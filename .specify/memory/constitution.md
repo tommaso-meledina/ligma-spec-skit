@@ -1,8 +1,10 @@
 <!--
 Sync Impact Report
-- Version change: 1.0.0 -> 1.1.0
+- Version change: 1.1.0 -> 1.1.1
 - Modified principles:
-  - III. Coverage Gate at Every Commit -> III. Coverage and Commit Discipline
+  - None
+- Renamed:
+  - Project name/title: Ligma Spec Kit -> LiGMA (License Generation Minimal Assistant)
 - Added sections:
   - None
 - Removed sections:
@@ -15,7 +17,7 @@ Sync Impact Report
 - Follow-up TODOs:
   - None
 -->
-# Ligma Spec Kit Constitution
+# LiGMA Constitution
 
 ## Core Principles
 
@@ -85,4 +87,4 @@ Compliance review expectations:
 - Every commit message MUST follow Conventional Commits without scope.
 - Agents MUST execute required commit operations autonomously.
 
-**Version**: 1.1.0 | **Ratified**: 2026-02-21 | **Last Amended**: 2026-02-21
+**Version**: 1.1.1 | **Ratified**: 2026-02-21 | **Last Amended**: 2026-02-21

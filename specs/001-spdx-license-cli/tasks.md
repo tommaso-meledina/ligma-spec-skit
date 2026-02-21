@@ -17,12 +17,12 @@
 
 **Purpose**: Initialize CLI scaffold, module metadata, and execution entrypoint.
 
-- [ ] T001 Initialize Go module metadata for binary `ligma` in `go.mod`
-- [ ] T002 Create CLI entrypoint and process exit handling in `cmd/ligma/main.go`
-- [ ] T003 [P] Create package directories with package docs in `internal/cli/doc.go`
-- [ ] T004 [P] Add SPDX package docs and responsibilities in `internal/spdx/doc.go`
-- [ ] T005 [P] Add write output package docs in `internal/writeout/doc.go`
-- [ ] T006 Add feature task tracking note mapped to GitHub issues via `gh` in `specs/001-spdx-license-cli/tasks.md`
+- [X] T001 Initialize Go module metadata for binary `ligma` in `go.mod`
+- [X] T002 Create CLI entrypoint and process exit handling in `cmd/ligma/main.go`
+- [X] T003 [P] Create package directories with package docs in `internal/cli/doc.go`
+- [X] T004 [P] Add SPDX package docs and responsibilities in `internal/spdx/doc.go`
+- [X] T005 [P] Add write output package docs in `internal/writeout/doc.go`
+- [X] T006 Add feature task tracking note mapped to GitHub issues via `gh` in `specs/001-spdx-license-cli/tasks.md`
 
 ---
 
@@ -32,16 +32,16 @@
 
 **⚠️ CRITICAL**: Complete this phase before starting user story implementation.
 
-- [ ] T007 Define fixed exit-code constants and lookup helpers in `internal/exitcode/codes.go`
-- [ ] T008 [P] Define SPDX index/detail payload models in `internal/spdx/model.go`
-- [ ] T009 [P] Implement ID normalization and case-insensitive comparison helpers in `internal/spdx/normalize.go`
-- [ ] T010 Implement HTTP SPDX client with 10s timeout and single retry in `internal/spdx/client.go`
-- [ ] T011 Implement shared command dispatcher skeleton and argument validation hooks in `internal/cli/dispatch.go`
-- [ ] T012 [P] Implement shared usage/help text template and command synopsis in `internal/cli/help.go`
-- [ ] T013 [P] Add unit tests for exit-code mapping semantics in `internal/exitcode/codes_test.go`
-- [ ] T014 [P] Add unit tests for SPDX model parsing and normalization in `internal/spdx/model_test.go`
-- [ ] T015 [P] Add unit tests for retry/timeout/source-failure behavior in `internal/spdx/client_test.go`
-- [ ] T016 Add baseline coverage gate test command documentation in `specs/001-spdx-license-cli/quickstart.md`
+- [X] T007 Define fixed exit-code constants and lookup helpers in `internal/exitcode/codes.go`
+- [X] T008 [P] Define SPDX index/detail payload models in `internal/spdx/model.go`
+- [X] T009 [P] Implement ID normalization and case-insensitive comparison helpers in `internal/spdx/normalize.go`
+- [X] T010 Implement HTTP SPDX client with 10s timeout and single retry in `internal/spdx/client.go`
+- [X] T011 Implement shared command dispatcher skeleton and argument validation hooks in `internal/cli/dispatch.go`
+- [X] T012 [P] Implement shared usage/help text template and command synopsis in `internal/cli/help.go`
+- [X] T013 [P] Add unit tests for exit-code mapping semantics in `internal/exitcode/codes_test.go`
+- [X] T014 [P] Add unit tests for SPDX model parsing and normalization in `internal/spdx/model_test.go`
+- [X] T015 [P] Add unit tests for retry/timeout/source-failure behavior in `internal/spdx/client_test.go`
+- [X] T016 Add baseline coverage gate test command documentation in `specs/001-spdx-license-cli/quickstart.md`
 
 **Checkpoint**: Shared runtime contracts are ready; user stories can proceed.
 
@@ -55,14 +55,14 @@
 
 ### Tests for User Story 1
 
-- [ ] T017 [P] [US1] Add dispatcher tests for `ls` success and usage path in `internal/cli/dispatch_ls_test.go`
-- [ ] T018 [P] [US1] Add SPDX index fetch/parse tests for list command path in `internal/spdx/client_ls_test.go`
+- [X] T017 [P] [US1] Add dispatcher tests for `ls` success and usage path in `internal/cli/dispatch_ls_test.go`
+- [X] T018 [P] [US1] Add SPDX index fetch/parse tests for list command path in `internal/spdx/client_ls_test.go`
 
 ### Implementation for User Story 1
 
-- [ ] T019 [US1] Implement `ls` command handler using live SPDX index in `internal/cli/dispatch.go`
-- [ ] T020 [US1] Implement deterministic ID extraction/sort rendering for `ls` in `internal/cli/dispatch.go`
-- [ ] T021 [US1] Wire `ls` command output/exit-code handling in `cmd/ligma/main.go`
+- [X] T019 [US1] Implement `ls` command handler using live SPDX index in `internal/cli/dispatch.go`
+- [X] T020 [US1] Implement deterministic ID extraction/sort rendering for `ls` in `internal/cli/dispatch.go`
+- [X] T021 [US1] Wire `ls` command output/exit-code handling in `cmd/ligma/main.go`
 
 **Checkpoint**: `ligma ls` is independently functional and testable.
 
@@ -76,16 +76,16 @@
 
 ### Tests for User Story 2
 
-- [ ] T022 [P] [US2] Add dispatcher tests for `get` argument validation and usage errors in `internal/cli/dispatch_get_test.go`
-- [ ] T023 [P] [US2] Add ID resolution tests (case-insensitive input -> canonical ID) in `internal/spdx/normalize_get_test.go`
-- [ ] T024 [P] [US2] Add detail document fetch/render tests for `get` in `internal/spdx/client_get_test.go`
+- [X] T022 [P] [US2] Add dispatcher tests for `get` argument validation and usage errors in `internal/cli/dispatch_get_test.go`
+- [X] T023 [P] [US2] Add ID resolution tests (case-insensitive input -> canonical ID) in `internal/spdx/normalize_get_test.go`
+- [X] T024 [P] [US2] Add detail document fetch/render tests for `get` in `internal/spdx/client_get_test.go`
 
 ### Implementation for User Story 2
 
-- [ ] T025 [US2] Implement `get` command argument validation and usage messaging in `internal/cli/dispatch.go`
-- [ ] T026 [US2] Implement canonical ID resolution against SPDX index in `internal/spdx/client.go`
-- [ ] T027 [US2] Implement detail fetch and license text rendering for `get` in `internal/cli/dispatch.go`
-- [ ] T028 [US2] Wire unknown-ID and source-failure exit-code mapping for `get` in `cmd/ligma/main.go`
+- [X] T025 [US2] Implement `get` command argument validation and usage messaging in `internal/cli/dispatch.go`
+- [X] T026 [US2] Implement canonical ID resolution against SPDX index in `internal/spdx/client.go`
+- [X] T027 [US2] Implement detail fetch and license text rendering for `get` in `internal/cli/dispatch.go`
+- [X] T028 [US2] Wire unknown-ID and source-failure exit-code mapping for `get` in `cmd/ligma/main.go`
 
 **Checkpoint**: `ligma get <ID>` is independently functional and testable.
 
@@ -99,16 +99,16 @@
 
 ### Tests for User Story 3
 
-- [ ] T029 [P] [US3] Add output-target path resolution tests (default cwd and explicit directory) in `internal/writeout/file_writer_test.go`
-- [ ] T030 [P] [US3] Add write failure tests (missing dir, non-dir path, permission errors) in `internal/writeout/file_writer_errors_test.go`
-- [ ] T031 [P] [US3] Add dispatcher tests for `write` command validation and error codes in `internal/cli/dispatch_write_test.go`
+- [X] T029 [P] [US3] Add output-target path resolution tests (default cwd and explicit directory) in `internal/writeout/file_writer_test.go`
+- [X] T030 [P] [US3] Add write failure tests (missing dir, non-dir path, permission errors) in `internal/writeout/file_writer_errors_test.go`
+- [X] T031 [P] [US3] Add dispatcher tests for `write` command validation and error codes in `internal/cli/dispatch_write_test.go`
 
 ### Implementation for User Story 3
 
-- [ ] T032 [US3] Implement output target validation and `<CanonicalID>.txt` naming in `internal/writeout/file_writer.go`
-- [ ] T033 [US3] Implement deterministic overwrite write behavior in `internal/writeout/file_writer.go`
-- [ ] T034 [US3] Implement `write` command orchestration (resolve ID, fetch detail, persist file) in `internal/cli/dispatch.go`
-- [ ] T035 [US3] Wire file-write failure exit-code mapping in `cmd/ligma/main.go`
+- [X] T032 [US3] Implement output target validation and `<CanonicalID>.txt` naming in `internal/writeout/file_writer.go`
+- [X] T033 [US3] Implement deterministic overwrite write behavior in `internal/writeout/file_writer.go`
+- [X] T034 [US3] Implement `write` command orchestration (resolve ID, fetch detail, persist file) in `internal/cli/dispatch.go`
+- [X] T035 [US3] Wire file-write failure exit-code mapping in `cmd/ligma/main.go`
 
 **Checkpoint**: `ligma write <ID> [path]` is independently functional and testable.
 
@@ -122,14 +122,14 @@
 
 ### Tests for User Story 4
 
-- [ ] T036 [P] [US4] Add help output contract tests for command list and usage examples in `internal/cli/help_test.go`
-- [ ] T037 [P] [US4] Add help exit-code description tests in `internal/cli/help_test.go`
+- [X] T036 [P] [US4] Add help output contract tests for command list and usage examples in `internal/cli/help_test.go`
+- [X] T037 [P] [US4] Add help exit-code description tests in `internal/cli/help_test.go`
 
 ### Implementation for User Story 4
 
-- [ ] T038 [US4] Implement finalized help text content for commands and args in `internal/cli/help.go`
-- [ ] T039 [US4] Implement `help` dispatch path and stdout behavior in `internal/cli/dispatch.go`
-- [ ] T040 [US4] Wire `help` command success exit handling in `cmd/ligma/main.go`
+- [X] T038 [US4] Implement finalized help text content for commands and args in `internal/cli/help.go`
+- [X] T039 [US4] Implement `help` dispatch path and stdout behavior in `internal/cli/dispatch.go`
+- [X] T040 [US4] Wire `help` command success exit handling in `cmd/ligma/main.go`
 
 **Checkpoint**: `ligma help` is independently functional and testable.
 
@@ -139,10 +139,10 @@
 
 **Purpose**: Validate quality gates and cross-story consistency.
 
-- [ ] T041 [P] Add integration-style CLI command flow tests (`ls/get/write/help`) in `cmd/ligma/main_test.go`
-- [ ] T042 [P] Add deterministic stderr message tests for error categories `1-4` in `internal/cli/dispatch_errors_test.go`
-- [ ] T043 Validate quickstart command examples against current implementation in `specs/001-spdx-license-cli/quickstart.md`
-- [ ] T044 Run formatting and commit-quality checks (`gofmt`, `go test`, coverage >90%) and record results in `specs/001-spdx-license-cli/quickstart.md`
+- [X] T041 [P] Add integration-style CLI command flow tests (`ls/get/write/help`) in `cmd/ligma/main_test.go`
+- [X] T042 [P] Add deterministic stderr message tests for error categories `1-4` in `internal/cli/dispatch_errors_test.go`
+- [X] T043 Validate quickstart command examples against current implementation in `specs/001-spdx-license-cli/quickstart.md`
+- [X] T044 Run formatting and commit-quality checks (`gofmt`, `go test`, coverage >90%) and record results in `specs/001-spdx-license-cli/quickstart.md`
 
 ---
 

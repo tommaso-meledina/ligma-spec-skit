@@ -42,3 +42,10 @@ gofmt -w .
 ```
 
 Coverage must remain above 90% before commit.
+
+## Validation Notes
+- Verified command examples against current implementation (`help`, `ls`, `get`, `write`).
+- Ran `gofmt -w .`.
+- Ran `go test ./...`.
+- Ran `go test ./... -coverprofile=coverage.out` and `go tool cover -func=coverage.out`.
+- Latest total coverage: `93.5%`.

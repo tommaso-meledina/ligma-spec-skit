@@ -229,3 +229,61 @@ Task: T037 [US4] help exit-code semantics tests
 
 - Phase 1 + Phase 2 + Phase 3 (US1 only)
 - Optional immediate extension: Phase 4 (US2) if core fetch path is stable
+
+---
+
+## GitHub Issue Mapping
+
+### Epic Issues (User Stories)
+
+- `US1` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/5`
+- `US2` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/6`
+- `US3` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/7`
+- `US4` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/8`
+
+### Task Issues
+
+- `T001` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/9`
+- `T002` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/10`
+- `T003` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/11`
+- `T004` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/12`
+- `T005` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/13`
+- `T006` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/14`
+- `T007` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/15`
+- `T008` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/16`
+- `T009` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/17`
+- `T010` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/18`
+- `T011` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/19`
+- `T012` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/20`
+- `T013` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/21`
+- `T014` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/22`
+- `T015` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/23`
+- `T016` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/24`
+- `T017` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/25`
+- `T018` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/26`
+- `T019` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/27`
+- `T020` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/28`
+- `T021` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/29`
+- `T022` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/30`
+- `T023` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/31`
+- `T024` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/32`
+- `T025` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/33`
+- `T026` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/34`
+- `T027` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/35`
+- `T028` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/36`
+- `T029` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/37`
+- `T030` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/38`
+- `T031` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/39`
+- `T032` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/40`
+- `T033` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/41`
+- `T034` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/42`
+- `T035` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/43`
+- `T036` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/44`
+- `T037` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/45`
+- `T038` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/46`
+- `T039` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/47`
+- `T040` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/48`
+- `T041` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/49`
+- `T042` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/50`
+- `T043` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/51`
+- `T044` -> `https://github.com/tommaso-meledina/ligma-spec-skit/issues/52`

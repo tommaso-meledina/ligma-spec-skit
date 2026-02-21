@@ -24,7 +24,7 @@ go build -o ligma ./cmd/ligma
 - `help` shows command syntax and exit code meanings.
 - `ls` prints license IDs from current upstream SPDX data.
 - `get <ID>` prints license text for canonical SPDX ID.
-- `write <ID> [path]` writes `<CanonicalID>.txt` in target directory.
+- `write <ID> [path]` writes `LICENSE` (no extension) in target directory.
 
 ## Error Behavior
 - Invalid usage returns `1`.

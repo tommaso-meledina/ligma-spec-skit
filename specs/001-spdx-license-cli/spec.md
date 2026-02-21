@@ -14,6 +14,7 @@
 - Q: How should `ligma write <ID> [path]` interpret `[path]`? → A: Always treat `[path]` as a directory and auto-generate the output filename.
 - Q: What upstream fetch timeout/retry policy should apply before returning source access failure? → A: 10-second timeout with 1 retry, then exit code `3`.
 - Q: If `[path]` does not exist, should `ligma write` create directories? → A: No, missing directories cause write error `4`.
+- Q: What should the output filename be for `ligma write`? → A: Always write to a file named `LICENSE` (no extension), regardless of license ID.
 
 ## User Scenarios & Testing *(mandatory)*
 
@@ -99,7 +100,7 @@ As a developer, I can run a help command to quickly learn valid commands and arg
 - **FR-006**: The CLI MUST provide command `ligma help` describing available commands and required/optional arguments.
 - **FR-007**: The CLI MUST use SPDX JSON data hosted in the `spdx/license-list-data` repository (`json` directory) as its authoritative source for available licenses and license content.
 - **FR-013**: `ligma ls`, `ligma get`, and `ligma write` MUST fetch SPDX data directly from upstream at command runtime and MUST NOT rely on bundled snapshots or stale local cache for command results.
-- **FR-014**: `ligma write` MUST treat `[path]` as a directory path only and MUST auto-generate the output filename from the canonical SPDX license ID as `<ID>.txt`.
+- **FR-014**: `ligma write` MUST treat `[path]` as a directory path only and MUST always write to a file named `LICENSE` (no extension), regardless of SPDX license ID.
 - **FR-015**: For upstream SPDX fetches, each command invocation MUST use a 10-second network timeout and at most 1 retry; if retrieval still fails, the CLI MUST return exit code `3`.
 - **FR-016**: `ligma write` MUST NOT create missing directories; if the target directory does not exist, the command MUST fail with exit code `4`.
 - **FR-008**: The CLI MUST return exit code `0` for successful command execution.

@@ -93,7 +93,7 @@
 
 ## Phase 5: User Story 3 - Write License to File (Priority: P2)
 
-**Goal**: Provide `ligma write <ID> [path]` writing `<CanonicalID>.txt` to target directory (or cwd).
+**Goal**: Provide `ligma write <ID> [path]` writing `LICENSE` (no extension) to target directory (or cwd).
 
 **Independent Test**: Run `ligma write MIT` and `ligma write MIT ./tmp`; verify created file content and filename. Verify missing/non-directory/non-writable path returns exit code `4`.
 
@@ -105,7 +105,7 @@
 
 ### Implementation for User Story 3
 
-- [X] T032 [US3] Implement output target validation and `<CanonicalID>.txt` naming in `internal/writeout/file_writer.go`
+- [X] T032 [US3] Implement output target validation and `LICENSE` (no extension) naming in `internal/writeout/file_writer.go`
 - [X] T033 [US3] Implement deterministic overwrite write behavior in `internal/writeout/file_writer.go`
 - [X] T034 [US3] Implement `write` command orchestration (resolve ID, fetch detail, persist file) in `internal/cli/dispatch.go`
 - [X] T035 [US3] Wire file-write failure exit-code mapping in `cmd/ligma/main.go`

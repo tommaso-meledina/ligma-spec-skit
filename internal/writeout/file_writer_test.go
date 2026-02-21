@@ -23,7 +23,7 @@ func TestResolveOutputPathDefaultAndExplicitDirectory(t *testing.T) {
 	if err != nil {
 		t.Fatalf("ResolveOutputPath default error: %v", err)
 	}
-	if filepath.Base(defaultPath) != "MIT.txt" || filepath.Dir(defaultPath) == "" {
+	if filepath.Base(defaultPath) != "LICENSE" || filepath.Dir(defaultPath) == "" {
 		t.Fatalf("unexpected default output path: %q", defaultPath)
 	}
 
@@ -35,7 +35,7 @@ func TestResolveOutputPathDefaultAndExplicitDirectory(t *testing.T) {
 	if err != nil {
 		t.Fatalf("ResolveOutputPath explicit error: %v", err)
 	}
-	if explicitPath != filepath.Join(explicitDir, "Apache-2.0.txt") {
+	if explicitPath != filepath.Join(explicitDir, "LICENSE") {
 		t.Fatalf("unexpected explicit output path: %q", explicitPath)
 	}
 }

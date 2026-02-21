@@ -61,7 +61,7 @@ func newHappyDispatcher() (*Dispatcher, *fakeSPDX, *fakeWriter) {
 			LicenseText: "Permission is hereby granted...",
 		},
 	}
-	writerStub := &fakeWriter{path: "/tmp/MIT.txt"}
+	writerStub := &fakeWriter{path: "/tmp/LICENSE"}
 	return NewDispatcher(spdxStub, writerStub), spdxStub, writerStub
 }
 

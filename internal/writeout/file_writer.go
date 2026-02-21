@@ -12,11 +12,13 @@ var (
 
 type FileWriter struct{}
 
+const outputFilename = "LICENSE"
+
 func NewFileWriter() *FileWriter {
 	return &FileWriter{}
 }
 
-func ResolveOutputPath(dirArg string, canonicalID string) (string, error) {
+func ResolveOutputPath(dirArg string, _ string) (string, error) {
 	target := dirArg
 	if target == "" {
 		wd, err := os.Getwd()
@@ -34,8 +36,7 @@ func ResolveOutputPath(dirArg string, canonicalID string) (string, error) {
 		return "", ErrInvalidTarget
 	}
 
-	filename := canonicalID + ".txt"
-	return filepath.Join(target, filename), nil
+	return filepath.Join(target, outputFilename), nil
 }
 
 func (f *FileWriter) WriteLicenseText(dirArg string, canonicalID string, text string) (string, error) {

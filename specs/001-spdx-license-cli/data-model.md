@@ -28,7 +28,7 @@
 - Fields:
   - `input_path` (string, optional): User-provided path argument.
   - `resolved_dir` (string, required): Absolute/relative directory selected for write.
-  - `filename` (string, required): `<CanonicalID>.txt`.
+  - `filename` (string, required): `LICENSE`.
   - `full_path` (string, required): Joined output file path.
 - Validation rules:
   - If `input_path` omitted, `resolved_dir` is current working directory.
@@ -53,7 +53,7 @@
 ## Relationships
 - `LicenseIndexEntry` is the lookup surface used to resolve a user-provided ID to canonical `license_id`.
 - `LicenseDocument` is fetched/selected by canonical `license_id`.
-- `OutputTarget` is derived from `LicenseDocument.license_id` for write filename generation.
+- `OutputTarget` uses fixed filename generation (`LICENSE`) and is independent of `LicenseDocument.license_id`.
 - `CommandResult` encapsulates outcomes across all other entities.
 
 ## State Transitions

@@ -29,8 +29,9 @@
   - Reflective command registry: rejected for reduced readability in a small tool.
 
 ## Decision 5: Output file naming and write semantics
-- Decision: Treat optional `[path]` as directory only and write to `<CanonicalID>.txt` inside that directory, overwriting existing files.
+- Decision: Treat optional `[path]` as directory only and write to `LICENSE` (no extension) inside that directory, overwriting existing files.
 - Rationale: Aligns with FR-014 and edge-case requirement for deterministic overwrite behavior.
 - Alternatives considered:
   - Allow file path input directly: rejected because spec defines `[path]` as directory-only.
+  - Name file after license ID: rejected because the desired project output is always `LICENSE`.
   - Refuse overwrite when file exists: rejected because spec calls for deterministic overwrite behavior.

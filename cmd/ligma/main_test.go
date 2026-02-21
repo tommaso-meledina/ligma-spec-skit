@@ -35,7 +35,7 @@ func (s *stubSPDX) FetchDetail(context.Context, string) (spdx.LicenseDocument, e
 type stubWriter struct{}
 
 func (w *stubWriter) WriteLicenseText(dirArg string, canonicalID string, text string) (string, error) {
-	return "/tmp/" + canonicalID + ".txt", nil
+	return "/tmp/LICENSE", nil
 }
 
 func TestExecuteCommandFlows(t *testing.T) {
@@ -50,7 +50,7 @@ func TestExecuteCommandFlows(t *testing.T) {
 	}{
 		{name: "ls", args: []string{"ls"}, wantExit: exitcode.Success, outHas: "Apache-2.0\nMIT"},
 		{name: "get", args: []string{"get", "mit"}, wantExit: exitcode.Success, outHas: "Permission is hereby granted..."},
-		{name: "write", args: []string{"write", "MIT"}, wantExit: exitcode.Success, outHas: "/tmp/MIT.txt"},
+		{name: "write", args: []string{"write", "MIT"}, wantExit: exitcode.Success, outHas: "/tmp/LICENSE"},
 		{name: "help", args: []string{"help"}, wantExit: exitcode.Success, outHas: "Usage: ligma <command> [arguments]"},
 	}
 

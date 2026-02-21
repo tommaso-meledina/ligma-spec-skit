@@ -30,7 +30,7 @@ Supported commands:
   - `[path]` optional directory path; defaults to current working directory.
 - Behavior:
   - `[path]` is always interpreted as directory.
-  - output file name is auto-generated as `<CanonicalID>.txt`.
+  - output file name is always `LICENSE` (no extension).
   - existing output file is overwritten deterministically.
   - missing directory is error (no directory creation).
 

@@ -8,14 +8,15 @@
 ## User Scenarios & Testing *(mandatory)*
 
 <!--
-  IMPORTANT: User stories should be PRIORITIZED as user journeys ordered by importance.
+  IMPORTANT: Keep this document concise and essential.
+  User stories should be PRIORITIZED as user journeys ordered by importance.
   Each user story/journey must be INDEPENDENTLY TESTABLE - meaning if you implement just ONE of them,
   you should still have a viable MVP (Minimum Viable Product) that delivers value.
   
   Assign priorities (P1, P2, P3, etc.) to each story, where P1 is the most critical.
   Think of each story as a standalone slice of functionality that can be:
   - Developed independently
-  - Tested independently
+  - Tested independently with simple unit-test logic
   - Deployed independently
   - Demonstrated to users independently
 -->
@@ -74,6 +75,7 @@
 
 - What happens when [boundary condition]?
 - How does system handle [error scenario]?
+- Which scenarios are explicitly excluded because testing them would require convoluted logic?
 
 ## Requirements *(mandatory)*
 
@@ -89,11 +91,15 @@
 - **FR-003**: Users MUST be able to [key interaction, e.g., "reset their password"]
 - **FR-004**: System MUST [data requirement, e.g., "persist user preferences"]
 - **FR-005**: System MUST [behavior, e.g., "log all security events"]
+- **FR-006**: Implementation MUST favor simple and clear code over verbose syntax.
+- **FR-007**: Automated unit tests MUST cover all in-scope behavior with straightforward test design.
+- **FR-008**: Coverage for in-scope behavior MUST remain above 90% at commit time.
 
-*Example of marking unclear requirements:*
+*Example of marking unclear requirements or explicit exclusions:*
 
-- **FR-006**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
-- **FR-007**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **FR-009**: System MUST authenticate users via [NEEDS CLARIFICATION: auth method not specified - email/password, SSO, OAuth?]
+- **FR-010**: System MUST retain user data for [NEEDS CLARIFICATION: retention period not specified]
+- **FR-011**: Scenario is out of scope: [EXCLUSION: requires convoluted testing logic not aligned with constitution]
 
 ### Key Entities *(include if feature involves data)*
 

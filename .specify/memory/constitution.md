@@ -1,50 +1,88 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report
+- Version change: 1.0.0 -> 1.1.0
+- Modified principles:
+  - III. Coverage Gate at Every Commit -> III. Coverage and Commit Discipline
+- Added sections:
+  - None
+- Removed sections:
+  - None
+- Templates requiring updates:
+  - ✅ updated: .specify/templates/plan-template.md
+  - ✅ checked: .specify/templates/spec-template.md
+  - ✅ updated: .specify/templates/tasks-template.md
+  - ✅ checked: .specify/templates/commands/*.md (no files present)
+- Follow-up TODOs:
+  - None
+-->
+# Ligma Spec Kit Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Simplicity and Clarity First
+All production code MUST be simple, clear, and easy to reason about. Verbose or ornate
+syntax MUST be rejected when a simpler equivalent exists. If a feature requires complex
+test harnesses or convoluted implementation logic, the scope MUST be reduced.
+Rationale: simple code lowers defect rate and maintenance cost.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Unit Test Discipline
+Every implemented behavior MUST be covered by straightforward unit tests. Test design MUST
+favor readable setup and deterministic assertions. Scenarios that require convoluted test
+logic MAY be explicitly excluded from scope and recorded in the spec.
+Rationale: simple tests preserve development speed and confidence.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Coverage and Commit Discipline
+Before any commit, the full test suite MUST pass and unit test coverage MUST remain above
+90 percent. A commit that fails tests, falls below the coverage threshold, or introduces
+format/style violations is non-compliant and MUST NOT be created.
+Commit messages MUST follow Conventional Commits and MUST omit the optional scope component
+(e.g., `feat: add parser`, not `feat(parser): add parser`).
+Rationale: strict quality gates and consistent history prevent regressions and improve traceability.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Lean Specifications
+Specification documents MUST contain only essential requirements, constraints, scenarios,
+and acceptance criteria. Non-essential narrative and verbose prose MUST be removed.
+Rationale: concise specs improve alignment and reduce ambiguity.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Minimalist Go Stack
+The project MUST be implemented in plain Go with the standard library by default.
+Third-party libraries MAY be used only when clearly justified and no practical standard
+library approach exists.
+Rationale: fewer dependencies reduce attack surface and operational complexity.
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+## Task Lifecycle on GitHub Issues
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+All implementation tasks MUST be represented as GitHub issues on the repository configured
+as the `origin` remote. Issue creation, assignment, discussion, status updates, and closure
+MUST be performed using the `gh` CLI. Local-only task tracking is non-compliant.
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+## Commit and Quality Gate Workflow
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+Commits MUST be made frequently at stable states. A stable state is a coherent increment
+where code builds, tests pass, coverage is above 90 percent, and formatting/style follow Go
+standards (`gofmt` and `go test` compliance). Agents operating on this repository MUST
+execute commit operations autonomously when a commit is required by workflow, rather than
+only proposing commit messages.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+This constitution is authoritative over planning, specification, and task artifacts.
+Amendments require:
+- an explicit change proposal,
+- updates to affected templates and operational docs,
+- and a recorded version bump according to semantic versioning.
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+Versioning policy:
+- MAJOR: incompatible governance changes or principle removals/redefinitions.
+- MINOR: new principle or materially expanded mandatory guidance.
+- PATCH: clarifications that do not change normative behavior.
+
+Compliance review expectations:
+- Every plan MUST include a constitution check before implementation.
+- Every spec MUST document exclusions for intentionally untested convoluted scenarios.
+- Every task set MUST include issue lifecycle steps via `gh`.
+- Every commit-ready change MUST pass tests, coverage threshold, and Go formatting checks.
+- Every commit message MUST follow Conventional Commits without scope.
+- Agents MUST execute required commit operations autonomously.
+
+**Version**: 1.1.0 | **Ratified**: 2026-02-21 | **Last Amended**: 2026-02-21
